@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_workspace_file>
+	<Workspace title="Workspace">
+		<Project filename="../c++ projects/C++ projects 2/Boateng/console calculator app/switch 2.cbp" />
+		<Project filename="../c++ projects/C++ projects 2/Boateng/Purchase Project/Purchase Project.cbp" />
+		<Project filename="../c++ projects/C++ projects 2/Boateng/Purchase Project/switch project/switch project.cbp" />
+		<Project filename="../c++ projects/C++ projects 2/Boateng/circumference/circumference.cbp" />
+		<Project filename="../c++ projects/C++ projects 2/Boateng/switch 2/switch 2.cbp" />
+		<Project filename="../c++ projects/C++ projects 2/Boateng/ternary/ternary.cbp" />
+		<Project filename="../c++ projects/C++ projects 2/Boateng/boolean/boolean.cbp" />
+		<Project filename="../c++ projects/C++ projects 2/Boateng/temperature conversion/temperature conversion.cbp" />
+		<Project filename="../c++ projects/C++ projects 2/Boateng/naming/naming.cbp" />
+		<Project filename="../c++ projects/C++ projects 2/Boateng/while loop/while loop.cbp" />
+		<Project filename="../c++ projects/C++ projects 2/Boateng/Do while loop/Do while loop.cbp" />
+		<Project filename="../c++ projects/C++ projects 2/Boateng/full loop/full loop.cbp" />
+		<Project filename="../c++ projects/C++ projects 2/Boateng/Break and continue/Break and continue.cbp" />
+		<Project filename="../c++ projects/C++ projects 2/Boateng/nested loop/nested loop.cbp" />
+		<Project filename="../c++ projects/C++ projects 2/Boateng/random number generator/random number generator.cbp" />
+		<Project filename="../c++ projects/C++ projects 2/Boateng/random generate event/random generate event.cbp" />
+		<Project filename="../c++ projects/C++ projects 2/Boateng/number guessing game/number guessing game.cbp" />
+		<Project filename="../c++ projects/C++ projects 2/Boateng/USER defined functions/USER defined functions.cbp" />
+		<Project filename="../c++ projects/C++ projects 2/Boateng/return keyword/return keyword.cbp" />
+		<Project filename="../c++ projects/C++ projects 2/Boateng/overload function/overload function.cbp" />
+		<Project filename="../c++ projects/C++ projects 2/Boateng/variable scope/variable scope.cbp" />
+		<Project filename="../c++ projects/C++ projects 2/Boateng/Bnking practice program/Bnking practice program.cbp" />
+		<Project filename="../c++ projects/C++ projects 2/Boateng/rock paper scissors/rock paper scissors.cbp" />
+		<Project filename="../c++ projects/C++ projects 2/Boateng/rock paper scissors 2/rock paper scissors 2.cbp" />
+		<Project filename="../c++ projects/C++ projects 2/Boateng/quiz game/quiz game.cbp" />
+		<Project filename="../c++ projects/C++ projects 2/Boateng/credit card validator/credit card validator.cbp" />
+		<Project filename="../c++ projects/C++ projects 2/Boateng/TIC TAC TOE GAME/TIC TAC TOE GAME.cbp" />
+		<Project filename="../c++ projects/C++ projects 2/Boateng/object oriented/object oriented.cbp" />
+		<Project filename="../c++ projects/C++ projects 2/Boateng/MY end of semister project/MY end of semister project.cbp" />
+		<Project filename="../c++ projects/C++ projects 2/Boateng/MATRIX MULTIPLIER/MATRIX MULTIPLIER.cbp" />
+	</Workspace>
+</CodeBlocks_workspace_file>
